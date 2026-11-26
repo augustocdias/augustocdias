@@ -1,33 +1,46 @@
-<img src="https://images.unsplash.com/photo-1431512284068-4c4002298068?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1280&h=300&q=100"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Augusto César Dias — Lead Software Engineer" src="assets/header-light.svg">
+</picture>
 
-### Hi there 👋, I'm Augusto. I'm a software engineer. Welcome to my gh page! 
+I make complex systems work together. I've built software since 2007, across financial systems, large online platforms and end-to-end encryption. I'm at my best when a problem isn't neatly defined yet: I learn the domain, shape the solution and see it through delivery.
 
-- 🔭 I’m currently working in Nelly
-- 🌱 I’m currently working with and learning **Rust**
-- ⚡ Fun fact **I love football (soccer if you're American), gaming and cooking.**
+Today I'm a Lead Software Engineer at **Nelly Solutions** in Berlin, building integrations for dental and medical practices. **Rust** is my favorite language, but I pick whatever fits the problem. I use AI to plan and review small, verifiable pieces of work; the decisions stay mine.
 
-How to reach me: 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/augustodias/)
 
-[<img align="left" alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />][linkedin]
-[<img align="left" alt="stackoverflow" src="https://img.shields.io/badge/stack%20overflow-FE7A16?logo=stack-overflow&logoColor=white&style=for-the-badge" />][stackoverflow]
+### Public work
 
-<br />
-<br />
+| Project | What it is |
+| --- | --- |
+| [**Dali**](https://github.com/olxgroup-oss/dali) | Rust image-processing service. I wrote the original implementation at OLX and got it released as open source |
+| [**Core Crypto**](https://github.com/wireapp/core-crypto) · [**OpenMLS**](https://github.com/openmls/openmls) | Wire's end-to-end encryption library and the MLS implementation under it |
+| [**vscode-shell-command**](https://github.com/augustocdias/vscode-shell-command) | VS Code task inputs from shell commands |
+| [**nixos**](https://github.com/augustocdias/nixos) | My NixOS and nix-darwin setup, including the AI agent harnesses I use |
+| [**gatekeeper.nvim**](https://github.com/augustocdias/gatekeeper.nvim) | Makes Neovim buffers outside the cwd read-only |
+| [**dank-pinentry**](https://github.com/augustocdias/dank-pinentry) | A Rust pinentry built for DankMaterialShell |
 
-### Languages
+### Career
 
-<p align="left"> <a href="https://www.rust-lang.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="rust" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a><a href="https://www.python.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="python" width="40" height="40"/> </a></p>
+| When | Where | Role |
+| --- | --- | --- |
+| 2025 – now | Nelly Solutions | Lead Software Engineer: practice-management integrations in TypeScript, Rust and PostgreSQL |
+| 2022 – 2025 | Wire | Software Engineer: end-to-end encryption in Rust for Android, iOS and WebAssembly |
+| 2020 – 2022 | flowciety | Lead Software Engineer: Rust backend for a blockchain platform with encrypted messaging |
+| 2018 – 2020 | OLX Group | Senior Software Engineer: classifieds platform on AWS, Java, Kotlin and Rust |
+| 2016 – 2018 | Zalando, Canto | Software Engineer: high-volume stock and price services in Java |
+| 2007 – 2016 | Brazil | Tech lead of a 15-person team, fintech co-founder, low-latency trading systems in C++ and Java |
 
-### :zap: GitHub Stats
+### Tools I use
 
-  <table>
-    <tr>
-        <td><img width="340px" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=augustocdias&hide=html&layout=compact&theme=dark" /></td>
-        <td><img width="406px" align="center" src="https://github-readme-stats.vercel.app/api?username=augustocdias&hide=html&layout=full&theme=dark"/></td>
-    </tr>   
-  </table>
+![Rust](https://img.shields.io/badge/Rust-1e1e2e?style=flat-square&logo=rust&logoColor=fab387)
+![TypeScript](https://img.shields.io/badge/TypeScript-1e1e2e?style=flat-square&logo=typescript&logoColor=89b4fa)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e1e2e?style=flat-square&logo=postgresql&logoColor=89b4fa)
+![Kotlin](https://img.shields.io/badge/Kotlin-1e1e2e?style=flat-square&logo=kotlin&logoColor=cba6f7)
+![Java](https://img.shields.io/badge/Java-1e1e2e?style=flat-square&logo=openjdk&logoColor=f38ba8)
+![Lua](https://img.shields.io/badge/Lua-1e1e2e?style=flat-square&logo=lua&logoColor=89b4fa)
+![Nix](https://img.shields.io/badge/Nix-1e1e2e?style=flat-square&logo=nixos&logoColor=74c7ec)
+![Neovim](https://img.shields.io/badge/Neovim-1e1e2e?style=flat-square&logo=neovim&logoColor=a6e3a1)
+![Hyprland](https://img.shields.io/badge/Hyprland-1e1e2e?style=flat-square&logo=hyprland&logoColor=94e2d5)
 
-
-[linkedin]: https://www.linkedin.com/in/augustodias/
-[stackoverflow]: https://stackoverflow.com/users/684562/augusto
-[twitter]: https://twitter.com/augustocdias
+Off the keyboard: football, gaming and cooking. I speak Portuguese, English and some German.
